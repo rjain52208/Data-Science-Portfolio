@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Riddhi Jain — Data Science Portfolio
+
+A polished, single-page portfolio built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **shadcn/ui**, **Framer Motion**, and **Lucide**.
+
+All content is driven from one source of truth: `src/data/portfolio.ts`.
+
+## Tech stack
+
+- Next.js (App Router) + TypeScript
+- Tailwind CSS + shadcn/ui
+- Framer Motion + Lucide
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies and run locally:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Build for production:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+## Live demo
 
-To learn more about Next.js, take a look at the following resources:
+- (Add your Vercel URL here after deployment)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Update content (single file)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Edit:
+
+- `src/data/portfolio.ts`
+
+This controls:
+
+- personal info + social links
+- about highlights
+- skills groups
+- experience
+- projects (case studies + metrics)
+- education
+- certifications
+- contact CTA
+- SEO title/description
+
+## Resume download
+
+The “Download Resume” CTA points to:
+
+- `public/resume.pdf`
+
+To replace it, overwrite that file with your latest PDF (keep the name `resume.pdf`).
+
+## Project visuals (screenshots/assets)
+
+By default, project visuals use **clean placeholders** in:
+
+- `public/images/projects/`
+
+If you want real screenshots from your repos, add images into:
+
+- `public/images/projects/`
+
+Then update the `visuals.images` paths for each project in `src/data/portfolio.ts`.
+
+Important: this site **does not generate or invent UI screenshots**.
+
+## GitHub links
+
+Project GitHub URLs live in:
+
+- `src/data/portfolio.ts` → `projects[].githubUrl`
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Push this folder (`data-science-portfolio/`) to a GitHub repo
+- Import into Vercel
+- Framework preset: **Next.js**
+- Build command: `npm run build`
+- Output: default
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+That’s it—no server required (static-friendly App Router page).
+
+## Author / contact
+
+- **Name**: Riddhi Jain
+- **Email**: rjain5@binghamton.edu
+- **GitHub**: `https://github.com/rjain52208`
+- **LinkedIn**: `https://linkedin.com/in/riddhijain2208`
